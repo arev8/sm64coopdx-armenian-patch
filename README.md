@@ -7,10 +7,6 @@
 
 [English](#english) · [Հայերեն](#armenian) · [SM64CoopDX](https://github.com/coop-deluxe/sm64coopdx)
 
-<img src="lakitu.png" width="320" alt="Lakitu’s opening dialogue in Armenian — Լակիտուի առաջին խոսքերը հայերենով">
-
-*Lakitu welcomes Mario • Լակիտուն ողջունում է Մարիոյին*
-
 </div>
 
 ---
